@@ -22,7 +22,7 @@ jobs:
       - name: Setup go
         uses: actions/setup-go@v7.1.0
         with:
-          go-version: 1.27.4
+          go-version: 1.27.5
       - name: Build & execute
         run: |
           go build -v ./...
